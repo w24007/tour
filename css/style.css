@@ -1,0 +1,163 @@
+@charset "utf-8";
+
+body {
+  background-image: url(../image/background.jpg);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+}
+
+ul {
+  list-style-type: none;
+}
+
+main {
+  clear: both;
+  text-align: center;
+}
+
+.pic {
+  width: 100%;
+  border-radius: 10%;
+}
+
+.mainlogo {
+  text-align: right;
+  float: left;
+  margin: 0 0 0 2%;
+}
+
+.mainlogo img {
+  height: 100px;
+}
+
+.mainlogo h1 {
+  float: right;
+  color: rgb(255, 255, 255);
+}
+
+.item {
+  height: 100px;
+  float: right;
+  justify-content: flex-end;
+}
+
+.item ul {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.item ul li {
+  margin: 35px 20px 20px 20px;
+}
+
+.item ul li a {
+  text-decoration: none;
+  color: black;
+}
+
+.support {
+  margin: 20px 80px 20px 80px;
+  text-align: center;
+}
+
+.support img {
+  width: 300px;
+  height: 450px;
+}
+
+.support li {
+  margin: 0 0 20px 0;
+}
+
+.support li a {
+  text-decoration: none;
+  color: white;
+  background-color: rgb(149, 89, 34);
+  border-radius: 5px;
+  padding: 3px;
+}
+
+.shop,
+.tour,
+.food {
+  display: flex;
+  justify-content: center;
+  text-align: left;
+  margin-bottom: 30px;
+}
+
+.support h1 {
+  font-size: 40px;
+  border-bottom: dashed 1px black;
+}
+
+.support ul li ul {
+  list-style-type: square;
+}
+
+.support ul li ul li {
+  font-size: 20px;
+}
+
+footer {
+  text-align: center;
+}
+
+footer ul {
+  display: flex;
+  justify-content: space-around;
+  padding: 0;
+}
+
+footer ul li {
+  background-color: rgb(244, 250, 172);
+  border: solid 2px rgb(149, 89, 34);
+  border-radius: 5px;
+  padding: 3px;
+}
+
+footer ul li a {
+  text-decoration: none;
+  color: black;
+}
+
+footer p {
+  font-size: 10px;
+}
+
+footer img {
+  width: 80%;
+}
+
+@media screen and (max-width: 600px) {
+  .shop,
+  .tour,
+  .food {
+    flex-direction: column;
+  }
+
+  .shoplogo {
+    flex-direction: column;
+  }
+
+  .shoplogo img {
+    margin: 0 0 0 20%;
+  }
+
+  .tourlogo {
+    flex-direction: column;
+  }
+
+  .tourlogo img {
+    margin: 0 0 0 20%;
+  }
+
+  .shoplogo {
+    flex-direction: column;
+  }
+
+  .shoplogo img {
+    margin: 0 0 0 20%;
+  }
+}

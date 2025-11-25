@@ -1,0 +1,64 @@
+@charset "utf-8";
+
+body {
+  text-align: center;
+}
+
+.hairlogo img {
+  width: 300px;
+  height: 450px;
+}
+
+.hairlogo {
+  display: flex;
+  justify-content: center;
+}
+
+.hairlogo h1 {
+  border-bottom: dashed 1px black;
+}
+
+.hairlogo ul {
+  width: 40%;
+  padding: 80px;
+}
+
+.hairlogo1{
+  text-align: left;
+}
+
+.sabisu img {
+  width: 300px;
+  height: 250px;
+  margin: 20px 0 20px 0;
+}
+
+.hmark1,
+.hmark2,
+.hmark3 {
+  justify-content: center;
+}
+
+.sabisu h2 {
+  border-bottom: dashed 1px black;
+}
+
+.sabisu li a {
+  text-decoration: none;
+  color: white;
+  background-color: rgb(149, 89, 34);
+  border-radius: 5px;
+  padding: 3px;
+}
+
+.sabisu ul {
+  padding: 0 60px;
+}
+
+.text {
+  text-align: left;
+}
+
+.sabisu iframe {
+  margin: 20px 0;
+}
